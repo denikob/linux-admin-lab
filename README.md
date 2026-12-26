@@ -21,5 +21,6 @@
 5. [Исследование системных журналов и диагностика событий Linux](05-log-investigation/README.md) — выполнено.
 6. [Диагностика сетевых подключений](06-network-troubleshooting/README.md) — выполнено.
 7. [Диагностика разрешения доменных имён](07-dns-troubleshooting/README.md) — выполнено.
+8. [Диагностика сетевых сервисов](08-network-service-troubleshooting/README.md) - выполнено.
 
 Работы будут добавляться по мере выполнения.

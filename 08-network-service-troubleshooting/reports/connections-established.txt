@@ -1,0 +1,7 @@
+Recv-Q Send-Q Local Address:Port  Peer Address:Port Process                           
+0      0          127.0.0.1:49030    127.0.0.1:8080  users:(("python3",pid=2678,fd=3))
+0      0          127.0.0.1:49034    127.0.0.1:8080  users:(("python3",pid=2678,fd=4))
+0      0          127.0.0.1:49048    127.0.0.1:8080  users:(("python3",pid=2678,fd=5))
+0      0          127.0.0.1:8080     127.0.0.1:49048 users:(("python3",pid=1214,fd=6))
+0      0          127.0.0.1:8080     127.0.0.1:49034 users:(("python3",pid=1214,fd=5))
+0      0          127.0.0.1:8080     127.0.0.1:49030 users:(("python3",pid=1214,fd=4))

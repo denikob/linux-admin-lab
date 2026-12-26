@@ -1,0 +1,8 @@
+total 0
+lrwx------ 1 denis denis 64 Dec 23 08:28 0 -> /dev/pts/0
+l-wx------ 1 denis denis 64 Dec 23 08:28 1 -> /home/denis/linux-admin-lab/08-network-service-troubleshooting/reports/server-all-addresses.txt
+l-wx------ 1 denis denis 64 Dec 23 08:28 2 -> /home/denis/linux-admin-lab/08-network-service-troubleshooting/reports/server-all-addresses.txt
+lrwx------ 1 denis denis 64 Dec 23 08:28 3 -> socket:[7868]
+lrwx------ 1 denis denis 64 Dec 23 09:25 4 -> socket:[17386]
+lrwx------ 1 denis denis 64 Dec 23 09:25 5 -> socket:[17387]
+lrwx------ 1 denis denis 64 Dec 23 09:25 6 -> socket:[17388]
